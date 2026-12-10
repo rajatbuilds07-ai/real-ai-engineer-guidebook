@@ -1,0 +1,2 @@
+tiktoken
+pydantic>=2.0
