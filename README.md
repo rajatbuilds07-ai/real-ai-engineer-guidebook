@@ -13,16 +13,21 @@ A structured, episode-by-episode engineering playbook covering how production AI
 
 ## Quickstart
 
+**1. Setup (run once):**
 ```bash
 git clone [https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git](https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git)
 cd real-ai-engineer-guidebook
 pip install -r requirements.txt
+```
 
-# Day 02 demo
+**2. Run any episode's demo:**
+```bash
+# Day 02: Tokens & Context Window
 python day-02-tokens-context-raw-output/demo_production_breaks.py
 
-# Day 03 demo
+# Day 03: Pydantic Structured Outputs & Retry Loop
 python day-03-context-and-structured-outputs/structured_output_demo.py
 
-# Day 04 demo
+# Day 04: RAG Chunking (Naive vs Recursive & Parent-Child)
 python day-04-rag-chunking/day4_chunking.py
+```
