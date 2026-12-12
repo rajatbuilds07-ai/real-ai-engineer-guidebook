@@ -2,6 +2,8 @@
 
 A structured, episode-by-episode engineering playbook covering how production AI systems are actually built, tested, and shipped.
 
+📄 **[Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/ai_engineer_roadmap_2026.pdf)**
+
 ## Episode Index
 
 | Day | Topic | Notes & Code |
@@ -10,12 +12,13 @@ A structured, episode-by-episode engineering playbook covering how production AI
 | **Day 02** | Why Raw LLM Output Breaks in Production (Tokens, Context & Raw Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
 | **Day 03** | Controlling Context & Enforcing Structured Outputs (Pydantic & Retry Loops) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
 | **Day 04** | Production RAG: Why Naive Chunking Breaks Retrieval (Recursive & Parent-Child) | [Notes & Demo Code](./day-04-rag-chunking/) |
+| **Day 05** | Production RAG: Hybrid Search (BM25 + Vectors + RRF) & Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
 
 ## Quickstart
 
 **1. Setup (run once):**
 ```bash
-git clone [https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git](https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git)
+git clone https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git
 cd real-ai-engineer-guidebook
 pip install -r requirements.txt
 ```
@@ -30,4 +33,7 @@ python day-03-context-and-structured-outputs/structured_output_demo.py
 
 # Day 04: RAG Chunking (Naive vs Recursive & Parent-Child)
 python day-04-rag-chunking/day4_chunking.py
+
+# Day 05: Hybrid Search (BM25 + Vectors + RRF) & Reranking
+python day-05-hybrid-search-reranking/hybrid_rerank_demo.py
 ```
