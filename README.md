@@ -14,6 +14,7 @@ A structured, episode-by-episode engineering playbook covering how production AI
 | **Day 04** | Production RAG: Why Naive Chunking Breaks Retrieval (Recursive & Parent-Child) | [Notes & Demo Code](./day-04-rag-chunking/) |
 | **Day 05** | Production RAG: Hybrid Search (BM25 + Vectors + RRF) & Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
 | **Day 06** | Production RAG: Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
+| **Day 07** | Production RAG: Embeddings Under the Hood (Dimensions, Cosine vs Dot & Domain Mismatch) | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
 
 ## Quickstart
 
@@ -40,4 +41,7 @@ python day-05-hybrid-search-reranking/hybrid_rerank_demo.py
 
 # Day 06: Layout-Aware PDF Parsing & OCR Fallback
 python day-06-layout-aware-pdf-ocr/pdf_parsing_comparison.py
+
+# Day 07: Embeddings (L2 Norm, Cosine vs Dot & Matryoshka Dims)
+python day-07-embeddings-similarity-math/embedding_similarity_demo.py
 ```
