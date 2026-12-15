@@ -16,6 +16,7 @@ A structured, episode-by-episode engineering playbook covering how production AI
 | **Day 06** | Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
 | **Day 07** | Embeddings Under the Hood: Dimensions, Cosine vs Dot & Domain Mismatch | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
 | **Day 08** | Vector DB Indexing: Flat vs HNSW vs IVF (Recall vs Latency Trade-offs) | [Notes & Demo Code](./day-08-vector-indexing-hnsw/) |
+| **Day 09** | Multi-Tenant RAG Security: Pre-Filtering vs Post-Filtering Bugs | [Notes & Demo Code](./day-09-metadata-filtering-security/) |
 
 ## Quickstart
 
@@ -48,4 +49,7 @@ python day-07-embeddings-similarity-math/embedding_similarity_demo.py
 
 # Day 08: Vector Indexing (Flat vs HNSW vs Untuned ANN)
 python day-08-vector-indexing-hnsw/hnsw_tradeoff_sim.py
+
+# Day 09: Multi-Tenant RAG Security (Pre-Filtering vs Post-Filtering)
+python day-09-metadata-filtering-security/tenant_filter_demo.py
 ```
