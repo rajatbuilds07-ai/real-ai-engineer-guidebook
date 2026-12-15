@@ -2,19 +2,20 @@
 
 A structured, episode-by-episode engineering playbook covering how production AI systems are actually built, tested, and shipped.
 
-📄 **[Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/ai_engineer_roadmap_2026.pdf)**
+📄 **[Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf)**
 
 ## Episode Index
 
 | Day | Topic | Notes & Code |
 | :--- | :--- | :--- |
 | **Day 01** | The 4-Layer AI Engineer Stack (Orientation) | [View Notes](./day-01-roadmap/) |
-| **Day 02** | Why Raw LLM Output Breaks in Production (Tokens, Context & Raw Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
-| **Day 03** | Controlling Context & Enforcing Structured Outputs (Pydantic & Retry Loops) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
-| **Day 04** | Production RAG: Why Naive Chunking Breaks Retrieval (Recursive & Parent-Child) | [Notes & Demo Code](./day-04-rag-chunking/) |
-| **Day 05** | Production RAG: Hybrid Search (BM25 + Vectors + RRF) & Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
-| **Day 06** | Production RAG: Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
-| **Day 07** | Production RAG: Embeddings Under the Hood (Dimensions, Cosine vs Dot & Domain Mismatch) | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
+| **Day 02** | Why Raw LLM Output Breaks in Production (Tokens, Context & Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
+| **Day 03** | Controlling Context & Enforcing Structured Outputs (Pydantic + Retries) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
+| **Day 04** | Why Naive Fixed-Size Chunking Breaks RAG Retrieval | [Notes & Demo Code](./day-04-rag-chunking/) |
+| **Day 05** | Hybrid Search (BM25 + Vectors + RRF) & Cross-Encoder Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
+| **Day 06** | Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
+| **Day 07** | Embeddings Under the Hood: Dimensions, Cosine vs Dot & Domain Mismatch | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
+| **Day 08** | Vector DB Indexing: Flat vs HNSW vs IVF (Recall vs Latency Trade-offs) | [Notes & Demo Code](./day-08-vector-indexing-hnsw/) |
 
 ## Quickstart
 
@@ -42,6 +43,9 @@ python day-05-hybrid-search-reranking/hybrid_rerank_demo.py
 # Day 06: Layout-Aware PDF Parsing & OCR Fallback
 python day-06-layout-aware-pdf-ocr/pdf_parsing_comparison.py
 
-# Day 07: Embeddings (L2 Norm, Cosine vs Dot & Matryoshka Dims)
+# Day 07: Embeddings Math, Cosine vs Dot & Matryoshka Slicing
 python day-07-embeddings-similarity-math/embedding_similarity_demo.py
+
+# Day 08: Vector Indexing (Flat vs HNSW vs Untuned ANN)
+python day-08-vector-indexing-hnsw/hnsw_tradeoff_sim.py
 ```
