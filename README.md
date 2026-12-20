@@ -24,6 +24,7 @@ A zero-hype, production-first curriculum building real AI engineering systems fr
 | **Day 10** | Query Transformation: HyDE, Multi-Query Expansion & Decomposition | [Notes & Demo Code](./day-10-query-transformation/) |
 | **Day 11** | Contextual Retrieval & Late Chunking (Stop Orphan Chunks) | [Notes & Demo Code](./day-11-contextual-retrieval/) |
 | **Day 12** | Grounded Citations & Refusal Rules ('I Don't Know' Beats Guessing) | [Notes & Demo Code](./day-12-citations-and-refusal/) |
+| **Day 13** | Semantic Routing for RAG: When NOT to Hit the Vector DB | [Notes & Demo Code](./day-13-semantic-rag-routing/) |
 
 ---
 
@@ -51,4 +52,5 @@ python day-09-metadata-filtering-security/tenant_filter_demo.py
 python day-10-query-transformation/query_transform_demo.py
 python day-11-contextual-retrieval/contextual_chunk_demo.py
 python day-12-citations-and-refusal/grounded_citation_gate.py
+python day-13-semantic-rag-routing/semantic_router_demo.py
 ```
