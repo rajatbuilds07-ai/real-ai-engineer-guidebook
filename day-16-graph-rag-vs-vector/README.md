@@ -1,31 +1,33 @@
-# The Real AI Engineer Guidebook (100 Days)
+# The Real AI Engineer Guidebook (100-Day Series)
 
-Runnable production code, architecture patterns, and engineering notes accompanying **@rajatbuilds.ai** — 100 Days of Production AI Engineering.
+A zero-hype, production-first curriculum building real AI engineering systems from **Foundations → Production RAG → Agents & MCP → Evals & Guardrails**.
 
-📄 [Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf)
+> **Follow along:** [@rajatbuilds.ai](https://www.instagram.com/rajatbuilds.ai/) · **Interactive Hub & Articles:** [rajatbuilds.pages.dev](https://rajatbuilds.pages.dev/)
+
+📘 **[Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf)**
 
 ---
 
 ## Episode Index
 
-| Day | Module | Topic | Code & Notes |
-| --- | --- | --- | --- |
-| Day 01 | Layer 1 — Foundations | The Real 4-Layer AI Engineer Stack (Orientation) | [View Notes](./day-01-roadmap/) |
-| Day 02 | Layer 1 — Foundations | Why Raw LLM Output Breaks in Production (Tokens, Context & Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
-| Day 03 | Layer 1 — Foundations | Controlling Context & Enforcing Structured Outputs (Pydantic + Retries) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
-| Day 04 | Layer 2 — Production RAG | Why Naive Fixed-Size Chunking Breaks RAG Retrieval | [Notes & Demo Code](./day-04-rag-chunking/) |
-| Day 05 | Layer 2 — Production RAG | Hybrid Search (BM25 + Vectors + RRF) & Cross-Encoder Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
-| Day 06 | Layer 2 — Production RAG | Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
-| Day 07 | Layer 2 — Production RAG | Embeddings Under the Hood: Dimensions, Cosine vs Dot & Domain Mismatch | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
-| Day 08 | Layer 2 — Production RAG | Vector DB Indexing: Flat vs HNSW vs IVF (Recall vs Latency Trade-offs) | [Notes & Demo Code](./day-08-vector-indexing-hnsw/) |
-| Day 09 | Layer 2 — Production RAG | Multi-Tenant RAG Security: Pre-Filtering vs Post-Filtering Bugs | [Notes & Demo Code](./day-09-metadata-filtering-security/) |
-| Day 10 | Layer 2 — Production RAG | Query Transformation: HyDE, Multi-Query Expansion & Decomposition | [Notes & Demo Code](./day-10-query-transformation/) |
-| Day 11 | Layer 2 — Production RAG | Contextual Retrieval & Late Chunking (Stop Orphan Chunks) | [Notes & Demo Code](./day-11-contextual-retrieval/) |
-| Day 12 | Layer 2 — Production RAG | Grounded Citations & Refusal Rules ('I Don't Know' Beats Guessing) | [Notes & Demo Code](./day-12-citations-and-refusal/) |
-| Day 13 | Layer 2 — Production RAG | Semantic Routing for RAG: When NOT to Hit the Vector DB | [Notes & Demo Code](./day-13-semantic-rag-routing/) |
-| Day 14 | Layer 2 — Production RAG | Freshness & Incremental Indexing (Doc Hashing & Stale Tombstones) | [Notes & Demo Code](./day-14-incremental-rag-sync/) |
-| Day 15 | Layer 2 — Production RAG | Multi-Modal RAG: Charts, Slide Decks & Scanned Receipts | [Notes & Demo Code](./day-15-multimodal-rag/) |
-| Day 16 | Layer 2 — Production RAG | GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries | [Notes & Demo Code](./day-16-graph-rag-vs-vector/) |
+| Day | Topic | Resources |
+| :--- | :--- | :--- |
+| **Day 01** | The Real 4-Layer AI Engineer Stack (Orientation) | [View Notes](./day-01-roadmap/) |
+| **Day 02** | Why Raw LLM Output Breaks in Production (Tokens, Context & Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
+| **Day 03** | Controlling Context & Enforcing Structured Outputs (Pydantic + Retries) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
+| **Day 04** | Why Naive Fixed-Size Chunking Breaks RAG Retrieval | [Notes & Demo Code](./day-04-rag-chunking/) |
+| **Day 05** | Hybrid Search (BM25 + Vectors + RRF) & Cross-Encoder Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
+| **Day 06** | Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
+| **Day 07** | Embeddings Under the Hood: Dimensions, Cosine vs Dot & Domain Mismatch | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
+| **Day 08** | Vector DB Indexing: Flat vs HNSW vs IVF (Recall vs Latency Trade-offs) | [Notes & Demo Code](./day-08-vector-indexing-hnsw/) |
+| **Day 09** | Multi-Tenant RAG Security: Pre-Filtering vs Post-Filtering Bugs | [Notes & Demo Code](./day-09-metadata-filtering-security/) |
+| **Day 10** | Query Transformation: HyDE, Multi-Query Expansion & Decomposition | [Notes & Demo Code](./day-10-query-transformation/) |
+| **Day 11** | Contextual Retrieval & Late Chunking (Stop Orphan Chunks) | [Notes & Demo Code](./day-11-contextual-retrieval/) |
+| **Day 12** | Grounded Citations & Refusal Rules ('I Don't Know' Beats Guessing) | [Notes & Demo Code](./day-12-citations-and-refusal/) |
+| **Day 13** | Semantic Routing for RAG: When NOT to Hit the Vector DB | [Notes & Demo Code](./day-13-semantic-rag-routing/) |
+| **Day 14** | Freshness & Incremental Indexing (Doc Hashing & Stale Tombstones) | [Notes & Demo Code](./day-14-incremental-rag-sync/) |
+| **Day 15** | Multi-Modal RAG: Charts, Slide Decks & Scanned Receipts | [Notes & Demo Code](./day-15-multimodal-rag/) |
+| **Day 16** | GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries | [Notes & Demo Code](./day-16-graph-rag-vs-vector/) |
 
 ---
 
