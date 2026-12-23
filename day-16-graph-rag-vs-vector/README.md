@@ -1,62 +1,21 @@
-# The Real AI Engineer Guidebook (100-Day Series)
+# Day 16 — GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries
 
-A zero-hype, production-first curriculum building real AI engineering systems from **Foundations → Production RAG → Agents & MCP → Evals & Guardrails**.
+Flat Top-K vector search optimizes isolated chunk similarity (`cosine(query, chunk)`), so questions requiring relationship hops across 3+ separate documents (*"Which vendors share a parent company with our Tier-1 suppliers?"*) miss intermediate bridge chunks and fail silently. **GraphRAG** extracts `(Entity -> Relation -> Entity)` triples with `chunk_id` provenance so a bounded BFS traversal + vector hybrid retrieves the complete multi-hop evidence chain without blowing latency budgets.
 
-> **Follow along:** [@rajatbuilds.ai](https://www.instagram.com/rajatbuilds.ai/) · **Interactive Hub & Articles:** [rajatbuilds.pages.dev](https://rajatbuilds.pages.dev/)
+## Key Engineering Takeaways
 
-📘 **[Download the 2026 Production AI Engineer Roadmap (PDF)](./roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf)**
+1. **Flat Vector Fails Multi-Hop Joins:** Surface keyword overlap ranks generic policy/FAQ chunks above intermediate corporate-filing or subsidiary bridge chunks (`C_02`, `C_03`), starving the LLM of the connective evidence.
+2. **Store `chunk_id` Provenance on Every Edge:** Extract `(src, relation, dst, chunk_id)` triples at ingest time so traversing graph relationships resolves directly back to grounded source text instead of guessing from graph labels alone.
+3. **Use Hybrid Graph + Vector Instead of Full-Corpus Graph Overkill:** Running global LLM graph summarization over every simple query can spike latency (~4s). Seed lightweight 2–3 hop entity traversal only when relationship paths exist and merge with vector hits (~700ms total pipeline budget).
 
----
-
-## Episode Index
-
-| Day | Topic | Resources |
-| :--- | :--- | :--- |
-| **Day 01** | The Real 4-Layer AI Engineer Stack (Orientation) | [View Notes](./day-01-roadmap/) |
-| **Day 02** | Why Raw LLM Output Breaks in Production (Tokens, Context & Text) | [Notes & Demo Code](./day-02-tokens-context-raw-output/) |
-| **Day 03** | Controlling Context & Enforcing Structured Outputs (Pydantic + Retries) | [Notes & Demo Code](./day-03-context-and-structured-outputs/) |
-| **Day 04** | Why Naive Fixed-Size Chunking Breaks RAG Retrieval | [Notes & Demo Code](./day-04-rag-chunking/) |
-| **Day 05** | Hybrid Search (BM25 + Vectors + RRF) & Cross-Encoder Reranking | [Notes & Demo Code](./day-05-hybrid-search-reranking/) |
-| **Day 06** | Why Naive PyPDF Fails on Corporate PDFs (Layout-Aware Parsing & OCR) | [Notes & Demo Code](./day-06-layout-aware-pdf-ocr/) |
-| **Day 07** | Embeddings Under the Hood: Dimensions, Cosine vs Dot & Domain Mismatch | [Notes & Demo Code](./day-07-embeddings-similarity-math/) |
-| **Day 08** | Vector DB Indexing: Flat vs HNSW vs IVF (Recall vs Latency Trade-offs) | [Notes & Demo Code](./day-08-vector-indexing-hnsw/) |
-| **Day 09** | Multi-Tenant RAG Security: Pre-Filtering vs Post-Filtering Bugs | [Notes & Demo Code](./day-09-metadata-filtering-security/) |
-| **Day 10** | Query Transformation: HyDE, Multi-Query Expansion & Decomposition | [Notes & Demo Code](./day-10-query-transformation/) |
-| **Day 11** | Contextual Retrieval & Late Chunking (Stop Orphan Chunks) | [Notes & Demo Code](./day-11-contextual-retrieval/) |
-| **Day 12** | Grounded Citations & Refusal Rules ('I Don't Know' Beats Guessing) | [Notes & Demo Code](./day-12-citations-and-refusal/) |
-| **Day 13** | Semantic Routing for RAG: When NOT to Hit the Vector DB | [Notes & Demo Code](./day-13-semantic-rag-routing/) |
-| **Day 14** | Freshness & Incremental Indexing (Doc Hashing & Stale Tombstones) | [Notes & Demo Code](./day-14-incremental-rag-sync/) |
-| **Day 15** | Multi-Modal RAG: Charts, Slide Decks & Scanned Receipts | [Notes & Demo Code](./day-15-multimodal-rag/) |
-| **Day 16** | GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries | [Notes & Demo Code](./day-16-graph-rag-vs-vector/) |
-
----
-
-## Quickstart
-
-### 1. Setup (run once)
+## Run the Demo
 
 ```bash
-git clone https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook.git
-cd real-ai-engineer-guidebook
-pip install -r requirements.txt
-```
-
-### 2. Run any episode's demo
-
-```bash
-python day-02-tokens-context-raw-output/demo_production_breaks.py
-python day-03-context-and-structured-outputs/structured_output_demo.py
-python day-04-rag-chunking/day4_chunking.py
-python day-05-hybrid-search-reranking/hybrid_rerank_demo.py
-python day-06-layout-aware-pdf-ocr/pdf_parsing_comparison.py
-python day-07-embeddings-similarity-math/embedding_similarity_demo.py
-python day-08-vector-indexing-hnsw/hnsw_tradeoff_sim.py
-python day-09-metadata-filtering-security/tenant_filter_demo.py
-python day-10-query-transformation/query_transform_demo.py
-python day-11-contextual-retrieval/contextual_chunk_demo.py
-python day-12-citations-and-refusal/grounded_citation_gate.py
-python day-13-semantic-rag-routing/semantic_router_demo.py
-python day-14-incremental-rag-sync/incremental_sync_demo.py
-python day-15-multimodal-rag/multimodal_index_pattern.py
 python day-16-graph-rag-vs-vector/mini_graph_rag.py
 ```
+
+Zero external dependencies (Python standard library only).
+
+## Next Episode
+
+**Day 17 — RAG Latency Optimization: Async Retrieval, Caching & Streaming**
