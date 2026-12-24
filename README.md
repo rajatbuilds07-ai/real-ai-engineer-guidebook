@@ -28,6 +28,15 @@ A zero-hype, production-first curriculum building real AI engineering systems fr
 | **Day 14** | Freshness & Incremental Indexing (Doc Hashing & Stale Tombstones) | [Notes & Demo Code](./day-14-incremental-rag-sync/) |
 | **Day 15** | Multi-Modal RAG: Charts, Slide Decks & Scanned Receipts | [Notes & Demo Code](./day-15-multimodal-rag/) |
 | **Day 16** | GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries | [Notes & Demo Code](./day-16-graph-rag-vs-vector/) |
+| **Day 17** | RAG Latency Optimization: Async Retrieval, Caching & Streaming | [Notes & Demo Code](./day-17-rag-latency-optimization/) |
+| **Day 18** | Evaluating Retrieval Separately: Recall@K, MRR & NDCG | [Notes & Demo Code](./day-18-retrieval-eval-metrics/) |
+| **Day 19** | Evaluating Faithfulness & Context Precision (Automated RAG Evals) | [Notes & Demo Code](./day-19-rag-faithfulness-evals/) |
+| **Day 20** | End-to-End Production RAG Blueprint (Layer 2 Master Architecture) | [Notes & Demo Code](./day-20-production-rag-blueprint/) |
+| **Day 21** | How LLMs Generate Text: Prefill vs Decode & Memory Bandwidth | [Notes & Demo Code](./day-21-prefill-vs-decode/) |
+| **Day 22** | Attention & KV-Cache Explained: Why Long Context Explodes VRAM & Cost | [Notes & Demo Code](./day-22-kv-cache-explained/) |
+| **Day 23** | Prompt & Prefix Caching: Cutting Repeated Context Bills by 50–90% | [Notes & Demo Code](./day-23-prefix-caching/) |
+| **Day 24** | Temperature, Top-P, Seed & The Determinism Myth in Production | [Notes & Demo Code](./day-24-temperature-determinism-myth/) |
+| **Day 25** | Streaming SSE & Perceived Latency (TTFT vs Total Generation Time) | [Notes & Demo Code](./day-25-sse-streaming-ttft/) |
 
 ---
 
@@ -59,4 +68,13 @@ python day-13-semantic-rag-routing/semantic_router_demo.py
 python day-14-incremental-rag-sync/incremental_sync_demo.py
 python day-15-multimodal-rag/multimodal_index_pattern.py
 python day-16-graph-rag-vs-vector/mini_graph_rag.py
+python day-17-rag-latency-optimization/async_rag_pipeline.py
+python day-18-retrieval-eval-metrics/retrieval_metrics_eval.py
+python day-19-rag-faithfulness-evals/faithfulness_checker.py
+python day-20-production-rag-blueprint/rag_pipeline_skeleton.py
+python day-21-prefill-vs-decode/latency_profiler_sim.py
+python day-22-kv-cache-explained/kv_cache_memory_calc.py
+python day-23-prefix-caching/prefix_cache_ordering.py
+python day-24-temperature-determinism-myth/sampling_stability_test.py
+python day-25-sse-streaming-ttft/sse_stream_demo.py
 ```
